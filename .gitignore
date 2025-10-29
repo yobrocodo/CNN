@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+unet_env/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+*.zip
+*.tif
+*.hdf5
+*.h5
+data/Big fat dataset.zip
+data/BrEaST-Lesions*.zip
+data/BrEaST-Lesions*.xlsx
+data/membrane/train/aug/
+data/membrane/test/*_predict.png
+
+# MOFO folder (separate project)
+MOFO/
+
+# Model weights
+*.weights
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
